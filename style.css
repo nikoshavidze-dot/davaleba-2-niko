@@ -1,0 +1,125 @@
+body {
+  font-family: "Kumbh Sans", sans-serif;
+  background: #f4f6f8;
+  color: #19202D;
+}
+
+
+.header {
+  background: url('bg-pattern-header.svg'), #5964E0;
+  background-size: cover;
+  padding: 48px 0 90px;
+  border-radius: 0 0 0 100px;
+}
+
+.shida {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.satauri {
+  font-size: 32px;
+  font-weight: 700;
+  color: rgb(237, 241, 245);
+}
+
+
+.modzebna {
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  border-radius: 6px;
+  height: 80px;
+  margin-top: 40px;
+  gap: 24px;
+}
+
+.modzebna .modzebna-bar:nth-child(1) { width: 463px; }
+.modzebna .modzebna-bar:nth-child(2) { width: 300px; }
+.gilaki-checkboxi {
+   width: 222px; display: flex; justify-content: space-between;
+   }
+
+.checkboxi {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.checkboxi input {
+  width: 20px;
+  height: 20px;
+}
+
+.modzebna-bar input {
+  width: 100%;
+  border: none;
+  font-size: 16px;
+}
+
+.gilaki {
+  width: 48px;
+  height: 48px;
+  background: #5964E0;
+  border-radius: 5px;
+  color: white;
+  border: none;
+  font-weight: 700;
+}
+
+
+
+.gridi {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 96px 24px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px,1fr));
+  gap: 65px;
+}
+
+
+.cardi {
+  background: white;
+  padding: 32px;
+  border-radius: 6px;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+}
+
+.cardi img {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  position: absolute;
+  top: -25px;
+  left: 32px;
+}
+
+.dro {
+  color: #6E8098;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.unari {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 12px 0;
+  color: #19202D;
+}
+
+.kompania {
+  color: #6E8098;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.qveyana {
+  color: #5964E0;
+  font-size: 14px;
+  font-weight: 700;
+}
